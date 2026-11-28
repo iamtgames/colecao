@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T23:00:24.975Z",
+  "updated": "2026-11-28T23:15:19.174Z",
   "youtubeCheckedAt": "2026-11-28T21:15:17.215Z",
   "live": [
     {
@@ -10,6 +10,15 @@
       "videoTitle": "MAIOR COLEÇÃO DE ZELDA - BLACK FRIDAY - AO VIVO",
       "videoUrl": "https://www.youtube.com/watch?v=CU3vA3peNg0",
       "thumbnail": "https://i.ytimg.com/vi/CU3vA3peNg0/hqdefault.jpg"
+    },
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Vem tranquilonn",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
