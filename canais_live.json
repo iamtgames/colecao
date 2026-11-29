@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:00:29.671Z",
+  "updated": "2026-11-29T15:15:24.171Z",
   "youtubeCheckedAt": "2026-11-29T14:45:20.131Z",
   "live": [
     {
@@ -10,6 +10,15 @@
       "videoTitle": "DIA TODO VENDENDO SNES - BLACK FRIDAY - AO VIVO",
       "videoUrl": "https://www.youtube.com/watch?v=jEt9u3qeGvc",
       "thumbnail": "https://i.ytimg.com/vi/jEt9u3qeGvc/hqdefault.jpg"
+    },
+    {
+      "id": 19,
+      "n": "cowboynanoo",
+      "plat": "twitch",
+      "login": "cowboynanoo",
+      "videoTitle": "+18 [GTAVI] [TRAVESSIA RP] 00 CROSS COMPANY | 24HRS NO CORRE",
+      "videoUrl": "https://www.twitch.tv/cowboynanoo",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cowboynanoo-440x248.jpg"
     }
   ]
 }
