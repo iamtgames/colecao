@@ -1,5 +1,15 @@
 {
-  "updated": "2026-11-29T04:30:21.506Z",
-  "youtubeCheckedAt": "2026-11-29T02:15:17.859Z",
-  "live": []
+  "updated": "2026-11-29T04:45:17.434Z",
+  "youtubeCheckedAt": "2026-11-29T04:45:17.434Z",
+  "live": [
+    {
+      "id": 7,
+      "n": "Sigchap",
+      "plat": "youtube",
+      "videoId": "jEt9u3qeGvc",
+      "videoTitle": "DIA TODO VENDENDO SNES - BLACK FRIDAY - AO VIVO",
+      "videoUrl": "https://www.youtube.com/watch?v=jEt9u3qeGvc",
+      "thumbnail": "https://i.ytimg.com/vi/jEt9u3qeGvc/hqdefault.jpg"
+    }
+  ]
 }
