@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T00:30:21.699Z",
-  "youtubeCheckedAt": "2026-11-29T22:15:17.634Z",
+  "updated": "2026-11-30T00:45:18.889Z",
+  "youtubeCheckedAt": "2026-11-30T00:45:18.889Z",
   "live": [
     {
       "id": 2,
@@ -10,6 +10,15 @@
       "videoTitle": "🌴GTA 6 : 🔴LIVE  DOMINGAO MARATONA !! CONT. HISTORIA",
       "videoUrl": "https://www.youtube.com/watch?v=vNQNA3aDWqM",
       "thumbnail": "https://i.ytimg.com/vi/vNQNA3aDWqM/hqdefault.jpg"
+    },
+    {
+      "id": 7,
+      "n": "Sigchap",
+      "plat": "youtube",
+      "videoId": "AWb6qRlEOKs",
+      "videoTitle": "DERBYLÓIDE AO VIVO 😂 | PROMOÇÕES, GAMES E MUITA BAGUNÇA!",
+      "videoUrl": "https://www.youtube.com/watch?v=AWb6qRlEOKs",
+      "thumbnail": "https://i.ytimg.com/vi/AWb6qRlEOKs/hqdefault.jpg"
     }
   ]
 }
