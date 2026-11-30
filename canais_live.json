@@ -1,5 +1,24 @@
 {
-  "updated": "2026-11-30T23:00:30.229Z",
-  "youtubeCheckedAt": "2026-11-30T20:45:20.085Z",
-  "live": []
+  "updated": "2026-11-30T23:15:19.894Z",
+  "youtubeCheckedAt": "2026-11-30T23:15:19.894Z",
+  "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "uvfvb3ch6Kg",
+      "videoTitle": "🌴GTA 6 : 🔴LIVE  50% BORA !!!",
+      "videoUrl": "https://www.youtube.com/watch?v=uvfvb3ch6Kg",
+      "thumbnail": "https://i.ytimg.com/vi/uvfvb3ch6Kg/hqdefault.jpg"
+    },
+    {
+      "id": 3,
+      "n": "Garimpo dos Games",
+      "plat": "youtube",
+      "videoId": "p8XA_1dHM4E",
+      "videoTitle": "Garimpo dos games  está ao vivo!",
+      "videoUrl": "https://www.youtube.com/watch?v=p8XA_1dHM4E",
+      "thumbnail": "https://i.ytimg.com/vi/p8XA_1dHM4E/hqdefault.jpg"
+    }
+  ]
 }
