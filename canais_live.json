@@ -1,24 +1,15 @@
 {
-  "updated": "2026-11-30T03:00:25.068Z",
-  "youtubeCheckedAt": "2026-11-30T00:45:18.889Z",
+  "updated": "2026-11-30T03:15:18.424Z",
+  "youtubeCheckedAt": "2026-11-30T03:15:18.424Z",
   "live": [
     {
       "id": 7,
       "n": "Sigchap",
       "plat": "youtube",
       "videoId": "AWb6qRlEOKs",
-      "videoTitle": "DERBYLÓIDE AO VIVO 😂 | PROMOÇÕES, GAMES E MUITA BAGUNÇA!",
+      "videoTitle": "DERBYLÓIDE AO VIVO 😂 | VENDENDO COLEÇAO DE SNES!",
       "videoUrl": "https://www.youtube.com/watch?v=AWb6qRlEOKs",
       "thumbnail": "https://i.ytimg.com/vi/AWb6qRlEOKs/hqdefault.jpg"
-    },
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Vem tranquilonn",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
