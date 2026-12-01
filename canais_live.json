@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-01T03:15:25.555Z",
+  "updated": "2026-12-01T03:30:23.869Z",
   "youtubeCheckedAt": "2026-12-01T01:45:19.896Z",
-  "live": [
-    {
-      "id": 3,
-      "n": "Garimpo dos Games",
-      "plat": "youtube",
-      "videoId": "p8XA_1dHM4E",
-      "videoTitle": "Garimpo dos games  está ao vivo!",
-      "videoUrl": "https://www.youtube.com/watch?v=p8XA_1dHM4E",
-      "thumbnail": "https://i.ytimg.com/vi/p8XA_1dHM4E/hqdefault.jpg"
-    }
-  ]
+  "live": []
 }
