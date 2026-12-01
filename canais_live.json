@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T23:45:20.759Z",
+  "updated": "2026-12-01T00:00:28.972Z",
   "youtubeCheckedAt": "2026-11-30T23:15:19.894Z",
   "live": [
     {
@@ -19,6 +19,15 @@
       "videoTitle": "Garimpo dos games  está ao vivo!",
       "videoUrl": "https://www.youtube.com/watch?v=p8XA_1dHM4E",
       "thumbnail": "https://i.ytimg.com/vi/p8XA_1dHM4E/hqdefault.jpg"
+    },
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Vem tranquilonn",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
