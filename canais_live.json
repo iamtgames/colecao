@@ -1,7 +1,34 @@
 {
-  "updated": "2026-12-01T21:30:26.645Z",
-  "youtubeCheckedAt": "2026-12-01T19:15:19.939Z",
+  "updated": "2026-12-01T21:45:21.487Z",
+  "youtubeCheckedAt": "2026-12-01T21:45:21.487Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "-7VsOdhZuTA",
+      "videoTitle": "🌴GTA 6 : 🔴LIVE  50% BORA !!!  PARTE 2",
+      "videoUrl": "https://www.youtube.com/watch?v=-7VsOdhZuTA",
+      "thumbnail": "https://i.ytimg.com/vi/-7VsOdhZuTA/hqdefault.jpg"
+    },
+    {
+      "id": 5,
+      "n": "DJ Games Retro",
+      "plat": "youtube",
+      "videoId": "Kjngm3DYi70",
+      "videoTitle": "🚀 Live de Vendas - DJ Games Retro AO VIVO | 01/12/2026",
+      "videoUrl": "https://www.youtube.com/watch?v=Kjngm3DYi70",
+      "thumbnail": "https://i.ytimg.com/vi/Kjngm3DYi70/hqdefault.jpg"
+    },
+    {
+      "id": 9,
+      "n": "Rodrigo Retro Games",
+      "plat": "youtube",
+      "videoId": "q5kZcTySncs",
+      "videoTitle": "LIVE DE VENDAS! (Rodrigo Games) Especial Black Friday 01/12",
+      "videoUrl": "https://www.youtube.com/watch?v=q5kZcTySncs",
+      "thumbnail": "https://i.ytimg.com/vi/q5kZcTySncs/hqdefault.jpg"
+    },
     {
       "id": 19,
       "n": "cowboynanoo",
