@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T23:45:18.916Z",
+  "updated": "2026-12-02T00:00:28.083Z",
   "youtubeCheckedAt": "2026-12-01T21:45:21.487Z",
   "live": [
     {
@@ -28,6 +28,15 @@
       "videoTitle": "LIVE DE VENDAS! (Rodrigo Games) Especial Black Friday 01/12",
       "videoUrl": "https://www.youtube.com/watch?v=q5kZcTySncs",
       "thumbnail": "https://i.ytimg.com/vi/q5kZcTySncs/hqdefault.jpg"
+    },
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Vem tranquilonn",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
