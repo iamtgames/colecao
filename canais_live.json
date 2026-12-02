@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T23:00:27.241Z",
+  "updated": "2026-12-02T23:15:20.486Z",
   "youtubeCheckedAt": "2026-12-02T22:45:21.075Z",
   "live": [
     {
@@ -19,6 +19,15 @@
       "videoTitle": "LIVE DE VENDAS! (Rodrigo Games) Black Friday Parte 2",
       "videoUrl": "https://www.youtube.com/watch?v=LnY3ndJN8cM",
       "thumbnail": "https://i.ytimg.com/vi/LnY3ndJN8cM/hqdefault.jpg"
+    },
+    {
+      "id": 14,
+      "n": "tofogames10",
+      "plat": "twitch",
+      "login": "tofogames10",
+      "videoTitle": "Live de Vendas",
+      "videoUrl": "https://www.twitch.tv/tofogames10",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tofogames10-440x248.jpg"
     }
   ]
 }
