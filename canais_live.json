@@ -1,5 +1,24 @@
 {
-  "updated": "2026-12-02T22:39:32.923Z",
-  "youtubeCheckedAt": "2026-12-02T20:15:21.060Z",
-  "live": []
+  "updated": "2026-12-02T22:45:21.075Z",
+  "youtubeCheckedAt": "2026-12-02T22:45:21.075Z",
+  "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "WY4uSBFcZl8",
+      "videoTitle": "🌴GTA 6 : 🔴LIVE JA FOI METADE ! PARTIU ZERAR!",
+      "videoUrl": "https://www.youtube.com/watch?v=WY4uSBFcZl8",
+      "thumbnail": "https://i.ytimg.com/vi/WY4uSBFcZl8/hqdefault.jpg"
+    },
+    {
+      "id": 9,
+      "n": "Rodrigo Retro Games",
+      "plat": "youtube",
+      "videoId": "LnY3ndJN8cM",
+      "videoTitle": "LIVE DE VENDAS! (Rodrigo Games) Black Friday Parte 2",
+      "videoUrl": "https://www.youtube.com/watch?v=LnY3ndJN8cM",
+      "thumbnail": "https://i.ytimg.com/vi/LnY3ndJN8cM/hqdefault.jpg"
+    }
+  ]
 }
