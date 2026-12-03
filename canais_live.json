@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T01:00:27.683Z",
-  "youtubeCheckedAt": "2026-12-02T22:45:21.075Z",
+  "updated": "2026-12-03T01:15:21.624Z",
+  "youtubeCheckedAt": "2026-12-03T01:15:21.624Z",
   "live": [
     {
       "id": 2,
@@ -10,15 +10,6 @@
       "videoTitle": "🌴GTA 6 : 🔴LIVE JA FOI METADE ! PARTIU ZERAR!",
       "videoUrl": "https://www.youtube.com/watch?v=WY4uSBFcZl8",
       "thumbnail": "https://i.ytimg.com/vi/WY4uSBFcZl8/hqdefault.jpg"
-    },
-    {
-      "id": 14,
-      "n": "tofogames10",
-      "plat": "twitch",
-      "login": "tofogames10",
-      "videoTitle": "Live de Vendas",
-      "videoUrl": "https://www.twitch.tv/tofogames10",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tofogames10-440x248.jpg"
     }
   ]
 }
