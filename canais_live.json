@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-03T03:30:23.580Z",
-  "youtubeCheckedAt": "2026-12-03T01:15:21.624Z",
-  "live": []
+  "updated": "2026-12-03T03:45:26.008Z",
+  "youtubeCheckedAt": "2026-12-03T03:45:26.008Z",
+  "live": [
+    {
+      "id": 7,
+      "n": "Sigchap",
+      "plat": "youtube",
+      "videoId": "RrSrGarxpA4",
+      "videoTitle": "VENDENDO GAMES + RESENHA + RAP - AO VIVO",
+      "videoUrl": "https://www.youtube.com/watch?v=RrSrGarxpA4",
+      "thumbnail": "https://i.ytimg.com/vi/RrSrGarxpA4/hqdefault.jpg"
+    }
+  ]
 }
