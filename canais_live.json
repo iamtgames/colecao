@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-04T22:00:32.583Z",
-  "youtubeCheckedAt": "2026-12-04T19:45:21.264Z",
+  "updated": "2026-12-04T22:15:19.318Z",
+  "youtubeCheckedAt": "2026-12-04T22:15:19.318Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "6HAA8x9Forc",
+      "videoTitle": "🏆 LIVE GTA6 : CONT HISTORIA ESTA DEMAIS!!!!",
+      "videoUrl": "https://www.youtube.com/watch?v=6HAA8x9Forc",
+      "thumbnail": "https://i.ytimg.com/vi/6HAA8x9Forc/hqdefault.jpg"
+    },
     {
       "id": 7,
       "n": "Sigchap",
