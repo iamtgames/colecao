@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-04T16:00:32.244Z",
+  "updated": "2026-12-04T16:15:19.307Z",
   "youtubeCheckedAt": "2026-12-04T14:45:19.385Z",
-  "live": []
+  "live": [
+    {
+      "id": 19,
+      "n": "cowboynanoo",
+      "plat": "twitch",
+      "login": "cowboynanoo",
+      "videoTitle": "+18 |NEW WORLD| Servidores S.A 15hrs TESTBETA !newworld",
+      "videoUrl": "https://www.twitch.tv/cowboynanoo",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cowboynanoo-440x248.jpg"
+    }
+  ]
 }
