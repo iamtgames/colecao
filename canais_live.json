@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:45:17.748Z",
+  "updated": "2026-12-05T05:00:26.813Z",
   "youtubeCheckedAt": "2026-12-05T03:15:20.699Z",
   "live": [
     {
@@ -10,15 +10,6 @@
       "videoTitle": "SUBATHON - LOJA 24h FISICA ONLINE DE VIDEOGAMES (AO VIVO)",
       "videoUrl": "https://www.youtube.com/watch?v=CwpsLox7Iok",
       "thumbnail": "https://i.ytimg.com/vi/CwpsLox7Iok/hqdefault.jpg"
-    },
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Vem tranquilo, nao sei jogar isso",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
