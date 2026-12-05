@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-05T19:00:25.398Z",
+  "updated": "2026-12-05T19:15:17.223Z",
   "youtubeCheckedAt": "2026-12-05T18:15:16.887Z",
-  "live": []
+  "live": [
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Vem tranquilo, nao sei jogar isso",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
+    }
+  ]
 }
