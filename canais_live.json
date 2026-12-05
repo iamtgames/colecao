@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-05T23:00:28.919Z",
-  "youtubeCheckedAt": "2026-12-05T20:45:21.266Z",
+  "updated": "2026-12-05T23:15:18.952Z",
+  "youtubeCheckedAt": "2026-12-05T23:15:18.952Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "OfFw1_ljQn8",
+      "videoTitle": "🏆 LIVE GTA6 : COM VICE COFFEE!",
+      "videoUrl": "https://www.youtube.com/watch?v=OfFw1_ljQn8",
+      "thumbnail": "https://i.ytimg.com/vi/OfFw1_ljQn8/hqdefault.jpg"
+    },
     {
       "id": 17,
       "n": "joaodobife",
