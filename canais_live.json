@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-06T22:30:23.614Z",
+  "updated": "2026-12-06T22:45:19.310Z",
   "youtubeCheckedAt": "2026-12-06T21:45:21.811Z",
-  "live": [
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Watchdog Legions",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
-    }
-  ]
+  "live": []
 }
