@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-07T22:44:17.055Z",
-  "youtubeCheckedAt": "2026-12-07T20:15:20.457Z",
+  "updated": "2026-12-07T22:45:19.491Z",
+  "youtubeCheckedAt": "2026-12-07T22:45:19.491Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "7WlcU28SAN4",
+      "videoTitle": "🌴GTA 6 : 🔴LIVE NPC ESCONDIDO NO MEU GTA6",
+      "videoUrl": "https://www.youtube.com/watch?v=7WlcU28SAN4",
+      "thumbnail": "https://i.ytimg.com/vi/7WlcU28SAN4/hqdefault.jpg"
+    },
     {
       "id": 13,
       "n": "PELEHZADA",
