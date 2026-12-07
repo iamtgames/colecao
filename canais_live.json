@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-07T00:00:36.804Z",
-  "youtubeCheckedAt": "2026-12-06T21:45:21.811Z",
+  "updated": "2026-12-07T00:15:18.499Z",
+  "youtubeCheckedAt": "2026-12-07T00:15:18.499Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "Y4EcgU88S3Y",
+      "videoTitle": "🏆ANTEC RETRO GAMES LIVE 🕹️ #88 LIVE DE VENDAS - 06/12/2026",
+      "videoUrl": "https://www.youtube.com/watch?v=Y4EcgU88S3Y",
+      "thumbnail": "https://i.ytimg.com/vi/Y4EcgU88S3Y/hqdefault.jpg"
+    },
     {
       "id": 13,
       "n": "PELEHZADA",
