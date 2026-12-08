@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T01:00:26.724Z",
-  "youtubeCheckedAt": "2026-12-07T22:45:19.491Z",
+  "updated": "2026-12-08T01:15:18.418Z",
+  "youtubeCheckedAt": "2026-12-08T01:15:18.418Z",
   "live": [
     {
       "id": 2,
@@ -10,6 +10,15 @@
       "videoTitle": "🌴GTA 6 : 🔴LIVE NPC ESCONDIDO NO MEU GTA6",
       "videoUrl": "https://www.youtube.com/watch?v=7WlcU28SAN4",
       "thumbnail": "https://i.ytimg.com/vi/7WlcU28SAN4/hqdefault.jpg"
+    },
+    {
+      "id": 3,
+      "n": "Garimpo dos Games",
+      "plat": "youtube",
+      "videoId": "k4RUYxyzJEw",
+      "videoTitle": "Garimpo dos games  está ao vivo!",
+      "videoUrl": "https://www.youtube.com/watch?v=k4RUYxyzJEw",
+      "thumbnail": "https://i.ytimg.com/vi/k4RUYxyzJEw/hqdefault.jpg"
     },
     {
       "id": 17,
