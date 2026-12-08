@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T18:30:24.824Z",
-  "youtubeCheckedAt": "2026-12-08T16:15:23.131Z",
+  "updated": "2026-12-08T18:45:21.943Z",
+  "youtubeCheckedAt": "2026-12-08T18:45:21.943Z",
   "live": [
     {
       "id": 17,
@@ -10,6 +10,15 @@
       "videoTitle": "+18 FOLGA SUA LINDAAA, EU TE AMOOO!!! MES VIROU E O PRIME RENOVOU, ESCORREGA O SUB PA NÓS PUFAVO<3",
       "videoUrl": "https://www.twitch.tv/joaodobife",
       "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_joaodobife-440x248.jpg"
+    },
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Vem tranquilo",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
