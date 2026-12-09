@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T02:00:25.960Z",
-  "youtubeCheckedAt": "2026-12-08T23:45:18.642Z",
+  "updated": "2026-12-09T02:15:20.012Z",
+  "youtubeCheckedAt": "2026-12-09T02:15:20.012Z",
   "live": [
     {
       "id": 5,
@@ -12,15 +12,6 @@
       "thumbnail": "https://i.ytimg.com/vi/gTPSgALaccQ/hqdefault.jpg"
     },
     {
-      "id": 17,
-      "n": "joaodobife",
-      "plat": "twitch",
-      "login": "joaodobife",
-      "videoTitle": "+18 VAMO DE LOLZIN COM OS CRIA!!! MES VIROU E O PRIME RENOVOU, ESCORREGA O SUB PA NÓS PUFAVO<3",
-      "videoUrl": "https://www.twitch.tv/joaodobife",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_joaodobife-440x248.jpg"
-    },
-    {
       "id": 13,
       "n": "PELEHZADA",
       "plat": "twitch",
@@ -28,6 +19,15 @@
       "videoTitle": "Vem tranquilo",
       "videoUrl": "https://www.twitch.tv/pelehzada",
       "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
+    },
+    {
+      "id": 17,
+      "n": "joaodobife",
+      "plat": "twitch",
+      "login": "joaodobife",
+      "videoTitle": "+18 VAMO DE LOLZIN COM OS CRIA!!! MES VIROU E O PRIME RENOVOU, ESCORREGA O SUB PA NÓS PUFAVO<3",
+      "videoUrl": "https://www.twitch.tv/joaodobife",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_joaodobife-440x248.jpg"
     }
   ]
 }
