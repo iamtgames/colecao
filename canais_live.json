@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-09T19:30:34.919Z",
-  "youtubeCheckedAt": "2026-12-09T17:15:19.956Z",
-  "live": []
+  "updated": "2026-12-09T19:45:20.862Z",
+  "youtubeCheckedAt": "2026-12-09T19:45:20.862Z",
+  "live": [
+    {
+      "id": 7,
+      "n": "Sigchap",
+      "plat": "youtube",
+      "videoId": "SQFQpo-9nr4",
+      "videoTitle": "LIVE PLAYSTATION 5: God of War, GTA, The Last of Us e muito mais com preço de live 🔴",
+      "videoUrl": "https://www.youtube.com/watch?v=SQFQpo-9nr4",
+      "thumbnail": "https://i.ytimg.com/vi/SQFQpo-9nr4/hqdefault.jpg"
+    }
+  ]
 }
