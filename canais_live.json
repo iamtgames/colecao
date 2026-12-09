@@ -1,25 +1,7 @@
 {
-  "updated": "2026-12-09T03:00:32.723Z",
+  "updated": "2026-12-09T03:15:18.890Z",
   "youtubeCheckedAt": "2026-12-09T02:15:20.012Z",
   "live": [
-    {
-      "id": 5,
-      "n": "DJ Games Retro",
-      "plat": "youtube",
-      "videoId": "gTPSgALaccQ",
-      "videoTitle": "🚀 Live de Vendas - DJ Games Retro AO VIVO | 08/12/2026",
-      "videoUrl": "https://www.youtube.com/watch?v=gTPSgALaccQ",
-      "thumbnail": "https://i.ytimg.com/vi/gTPSgALaccQ/hqdefault.jpg"
-    },
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Vem tranquilo",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
-    },
     {
       "id": 17,
       "n": "joaodobife",
