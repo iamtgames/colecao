@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:45:18.708Z",
+  "updated": "2026-12-11T02:00:27.187Z",
   "youtubeCheckedAt": "2026-12-11T01:45:18.708Z",
   "live": [
     {
@@ -10,6 +10,15 @@
       "videoTitle": "🏆ANTEC RETRO GAMES LIVE 🕹️ #89 LIVE DE VENDAS - 10/12/2026",
       "videoUrl": "https://www.youtube.com/watch?v=rKYR04YcaDw",
       "thumbnail": "https://i.ytimg.com/vi/rKYR04YcaDw/hqdefault.jpg"
+    },
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Vem tranquilo",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
