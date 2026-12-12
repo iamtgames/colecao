@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-12T11:00:27.794Z",
+  "updated": "2026-12-12T11:15:17.244Z",
   "youtubeCheckedAt": "2026-12-12T10:15:20.928Z",
-  "live": [
-    {
-      "id": 7,
-      "n": "Sigchap",
-      "plat": "youtube",
-      "videoId": "lwfp_pk80Z0",
-      "videoTitle": "LIVE 24H: vendendo games retrô sem parar | SNES, N64, PS1 e Game Boy 🔴",
-      "videoUrl": "https://www.youtube.com/watch?v=lwfp_pk80Z0",
-      "thumbnail": "https://i.ytimg.com/vi/lwfp_pk80Z0/hqdefault.jpg"
-    }
-  ]
+  "live": []
 }
