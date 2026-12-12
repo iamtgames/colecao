@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-12T00:00:26.139Z",
-  "youtubeCheckedAt": "2026-12-11T21:45:19.250Z",
+  "updated": "2026-12-12T00:15:20.061Z",
+  "youtubeCheckedAt": "2026-12-12T00:15:20.061Z",
   "live": [
+    {
+      "id": 1,
+      "n": "Diego Sheth",
+      "plat": "youtube",
+      "videoId": "VHG99CjUApE",
+      "videoTitle": "LIVE DE VENDAS !!!",
+      "videoUrl": "https://www.youtube.com/watch?v=VHG99CjUApE",
+      "thumbnail": "https://i.ytimg.com/vi/VHG99CjUApE/hqdefault.jpg"
+    },
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "xP93xNafsYk",
+      "videoTitle": "🌴GTA 6 : 🔴LIVE 80% SEXTOOOO ! PARTIU ZERAR!",
+      "videoUrl": "https://www.youtube.com/watch?v=xP93xNafsYk",
+      "thumbnail": "https://i.ytimg.com/vi/xP93xNafsYk/hqdefault.jpg"
+    },
     {
       "id": 17,
       "n": "joaodobife",
