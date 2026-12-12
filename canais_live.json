@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-12T22:30:21.318Z",
-  "youtubeCheckedAt": "2026-12-12T20:15:19.197Z",
-  "live": []
+  "updated": "2026-12-12T22:45:16.902Z",
+  "youtubeCheckedAt": "2026-12-12T22:45:16.902Z",
+  "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "ECEYNfzfB6o",
+      "videoTitle": "🌴GTA 6 : 🔴LIVE  SABADOOO NOVIDADES  ! PARTIU ZERAR!",
+      "videoUrl": "https://www.youtube.com/watch?v=ECEYNfzfB6o",
+      "thumbnail": "https://i.ytimg.com/vi/ECEYNfzfB6o/hqdefault.jpg"
+    }
+  ]
 }
