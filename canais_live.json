@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-13T23:30:23.593Z",
-  "youtubeCheckedAt": "2026-12-13T21:15:17.719Z",
+  "updated": "2026-12-13T23:45:17.960Z",
+  "youtubeCheckedAt": "2026-12-13T23:45:17.961Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "Qad5T7WJhZc",
+      "videoTitle": "🏆ANTEC RETRO GAMES LIVE 🕹️ #90 LIVE DE VENDAS - 13/12/2026",
+      "videoUrl": "https://www.youtube.com/watch?v=Qad5T7WJhZc",
+      "thumbnail": "https://i.ytimg.com/vi/Qad5T7WJhZc/hqdefault.jpg"
+    },
+    {
+      "id": 4,
+      "n": "Cara de Barata",
+      "plat": "youtube",
+      "videoId": "j4nZP-k1QOM",
+      "videoTitle": "LIVE DE VENDA SURPRESA...",
+      "videoUrl": "https://www.youtube.com/watch?v=j4nZP-k1QOM",
+      "thumbnail": "https://i.ytimg.com/vi/j4nZP-k1QOM/hqdefault.jpg"
+    },
     {
       "id": 17,
       "n": "joaodobife",
