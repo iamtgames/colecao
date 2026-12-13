@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-13T18:00:26.740Z",
+  "updated": "2026-12-13T18:15:21.041Z",
   "youtubeCheckedAt": "2026-12-13T16:15:20.150Z",
-  "live": [
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Vem tranquilo",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
-    }
-  ]
+  "live": []
 }
