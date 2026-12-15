@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-15T04:30:21.408Z",
+  "updated": "2026-12-15T04:45:19.296Z",
   "youtubeCheckedAt": "2026-12-15T03:15:19.125Z",
-  "live": [
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Dune Awakening leveling",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
-    }
-  ]
+  "live": []
 }
