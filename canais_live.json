@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-16T01:30:20.580Z",
-  "youtubeCheckedAt": "2026-12-15T23:15:16.106Z",
+  "updated": "2026-12-16T01:45:17.159Z",
+  "youtubeCheckedAt": "2026-12-16T01:45:17.160Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "U30OyX56cNc",
+      "videoTitle": "🌴GTA 6 : 🔴LIVE80% ! PARTIU ZERAR!",
+      "videoUrl": "https://www.youtube.com/watch?v=U30OyX56cNc",
+      "thumbnail": "https://i.ytimg.com/vi/U30OyX56cNc/hqdefault.jpg"
+    },
     {
       "id": 5,
       "n": "DJ Games Retro",
