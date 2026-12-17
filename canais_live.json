@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-17T22:30:26.123Z",
-  "youtubeCheckedAt": "2026-12-17T20:15:17.992Z",
+  "updated": "2026-12-17T22:45:21.519Z",
+  "youtubeCheckedAt": "2026-12-17T22:45:21.520Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "V_ARId5ID8Q",
+      "videoTitle": "🏆ANTEC RETRO GAMES LIVE 🕹️ #91 LIVE DE VENDAS - 17/12/2026",
+      "videoUrl": "https://www.youtube.com/watch?v=V_ARId5ID8Q",
+      "thumbnail": "https://i.ytimg.com/vi/V_ARId5ID8Q/hqdefault.jpg"
+    },
     {
       "id": 7,
       "n": "Sigchap",
