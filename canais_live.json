@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-18T03:30:42.826Z",
-  "youtubeCheckedAt": "2026-12-18T01:15:17.786Z",
+  "updated": "2026-12-18T03:45:25.209Z",
+  "youtubeCheckedAt": "2026-12-18T03:45:25.209Z",
   "live": [
+    {
+      "id": 7,
+      "n": "Sigchap",
+      "plat": "youtube",
+      "videoId": "K_XeAPa4oYQ",
+      "videoTitle": "LIVE 24H: JOGOS DE PS1 AO PS4 AO VIVO: clássicos do PlayStation com preço de loja 🔴",
+      "videoUrl": "https://www.youtube.com/watch?v=K_XeAPa4oYQ",
+      "thumbnail": "https://i.ytimg.com/vi/K_XeAPa4oYQ/hqdefault.jpg"
+    },
     {
       "id": 17,
       "n": "joaodobife",
