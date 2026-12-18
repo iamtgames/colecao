@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T20:00:39.012Z",
+  "updated": "2026-12-18T20:15:21.391Z",
   "youtubeCheckedAt": "2026-12-18T18:45:40.534Z",
   "live": [
     {
@@ -10,6 +10,15 @@
       "videoTitle": "LIVE 24H: DORMINDO AO VIVO: CADA PIX UM ATENDIMENTO🚨 🔴",
       "videoUrl": "https://www.youtube.com/watch?v=K_XeAPa4oYQ",
       "thumbnail": "https://i.ytimg.com/vi/K_XeAPa4oYQ/hqdefault.jpg"
+    },
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Gunbound voltou",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
     }
   ]
 }
