@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-19T21:00:26.972Z",
+  "updated": "2026-12-19T21:15:23.120Z",
   "youtubeCheckedAt": "2026-12-19T19:45:20.022Z",
-  "live": [
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Gunbound voltou",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
-    }
-  ]
+  "live": []
 }
