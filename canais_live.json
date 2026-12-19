@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-19T04:15:21.679Z",
+  "updated": "2026-12-19T04:30:24.628Z",
   "youtubeCheckedAt": "2026-12-19T02:15:23.884Z",
-  "live": [
-    {
-      "id": 1,
-      "n": "Diego Sheth",
-      "plat": "youtube",
-      "videoId": "B0n_vMxDZE4",
-      "videoTitle": "LIVE DE VENDAS !!!",
-      "videoUrl": "https://www.youtube.com/watch?v=B0n_vMxDZE4",
-      "thumbnail": "https://i.ytimg.com/vi/B0n_vMxDZE4/hqdefault.jpg"
-    }
-  ]
+  "live": []
 }
