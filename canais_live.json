@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:45:22.788Z",
+  "updated": "2026-12-20T07:00:25.283Z",
   "youtubeCheckedAt": "2026-12-20T05:45:20.563Z",
   "live": [
     {
@@ -10,6 +10,15 @@
       "videoTitle": "MADRUGADA RETRÔ ao vivo: playstation, nintendo, xbox, sega 🔴",
       "videoUrl": "https://www.youtube.com/watch?v=laAJ5e-3QIE",
       "thumbnail": "https://i.ytimg.com/vi/laAJ5e-3QIE/hqdefault.jpg"
+    },
+    {
+      "id": 17,
+      "n": "joaodobife",
+      "plat": "twitch",
+      "login": "joaodobife",
+      "videoTitle": "+18 CS ATÉ ABRIR VAGA NO TIME, LIVE ALCOOLICA COM A @reptilegirl666!!! MES VIROU E O PRIME RENOVOU, ESCORREGA O SUB PA NÓS PUFAVO<3",
+      "videoUrl": "https://www.twitch.tv/joaodobife",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_joaodobife-440x248.jpg"
     }
   ]
 }
