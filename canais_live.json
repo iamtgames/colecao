@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-20T23:00:28.311Z",
-  "youtubeCheckedAt": "2026-12-20T20:45:33.589Z",
+  "updated": "2026-12-20T23:15:20.863Z",
+  "youtubeCheckedAt": "2026-12-20T23:15:20.863Z",
   "live": [
+    {
+      "id": 2,
+      "n": "Antec.r",
+      "plat": "youtube",
+      "videoId": "x68BAElL3nA",
+      "videoTitle": "🏆ANTEC RETRO GAMES LIVE 🕹️ #92 ULTIMA 2026 LIVE DE VENDAS - 20/12/2026",
+      "videoUrl": "https://www.youtube.com/watch?v=x68BAElL3nA",
+      "thumbnail": "https://i.ytimg.com/vi/x68BAElL3nA/hqdefault.jpg"
+    },
     {
       "id": 17,
       "n": "joaodobife",
