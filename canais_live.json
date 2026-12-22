@@ -1,5 +1,15 @@
 {
-  "updated": "2026-12-22T22:30:27.002Z",
-  "youtubeCheckedAt": "2026-12-22T20:15:23.859Z",
-  "live": []
+  "updated": "2026-12-22T22:45:34.331Z",
+  "youtubeCheckedAt": "2026-12-22T22:45:34.331Z",
+  "live": [
+    {
+      "id": 5,
+      "n": "DJ Games Retro",
+      "plat": "youtube",
+      "videoId": "gKan6koGDEY",
+      "videoTitle": "🚀 Live de Vendas - DJ Games Retro AO VIVO | 22/12/2026",
+      "videoUrl": "https://www.youtube.com/watch?v=gKan6koGDEY",
+      "thumbnail": "https://i.ytimg.com/vi/gKan6koGDEY/hqdefault.jpg"
+    }
+  ]
 }
