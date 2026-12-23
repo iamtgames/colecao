@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T23:30:25.167Z",
-  "youtubeCheckedAt": "2026-12-23T21:15:21.769Z",
+  "updated": "2026-12-23T23:45:22.660Z",
+  "youtubeCheckedAt": "2026-12-23T23:45:22.660Z",
   "live": [
     {
       "id": 14,
@@ -10,6 +10,15 @@
       "videoTitle": "Live de Vendas",
       "videoUrl": "https://www.twitch.tv/tofogames10",
       "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tofogames10-440x248.jpg"
+    },
+    {
+      "id": 17,
+      "n": "joaodobife",
+      "plat": "twitch",
+      "login": "joaodobife",
+      "videoTitle": "+18 LIVE CULINARIA!! MES VIROU E O PRIME RENOVOU, ESCORREGA O SUB PA NÓS PUFAVO<3",
+      "videoUrl": "https://www.twitch.tv/joaodobife",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_joaodobife-440x248.jpg"
     }
   ]
 }
