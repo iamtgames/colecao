@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:00:26.722Z",
+  "updated": "2026-12-23T00:15:20.801Z",
   "youtubeCheckedAt": "2026-12-22T22:45:34.331Z",
   "live": [
     {
@@ -10,6 +10,24 @@
       "videoTitle": "🚀 Live de Vendas - DJ Games Retro AO VIVO | 22/12/2026",
       "videoUrl": "https://www.youtube.com/watch?v=gKan6koGDEY",
       "thumbnail": "https://i.ytimg.com/vi/gKan6koGDEY/hqdefault.jpg"
+    },
+    {
+      "id": 13,
+      "n": "PELEHZADA",
+      "plat": "twitch",
+      "login": "pelehzada",
+      "videoTitle": "Leveling Dune Awakening",
+      "videoUrl": "https://www.twitch.tv/pelehzada",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
+    },
+    {
+      "id": 17,
+      "n": "joaodobife",
+      "plat": "twitch",
+      "login": "joaodobife",
+      "videoTitle": "+18 HOJE O TEMPO TA BOM, TA BOM PRA TOMAR UMA SOPINHA RS!! MES VIROU E O PRIME RENOVOU, ESCORREGA O SUB PA NÓS PUFAVO<3",
+      "videoUrl": "https://www.twitch.tv/joaodobife",
+      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_joaodobife-440x248.jpg"
     }
   ]
 }
