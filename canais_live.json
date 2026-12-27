@@ -1,15 +1,5 @@
 {
-  "updated": "2026-12-27T02:00:43.600Z",
+  "updated": "2026-12-27T02:15:22.491Z",
   "youtubeCheckedAt": "2026-12-27T00:15:21.749Z",
-  "live": [
-    {
-      "id": 4,
-      "n": "Cara de Barata",
-      "plat": "youtube",
-      "videoId": "hkHxsf7eyDI",
-      "videoTitle": "LIVE DE VENDAS RESSACA DO NATAL !",
-      "videoUrl": "https://www.youtube.com/watch?v=hkHxsf7eyDI",
-      "thumbnail": "https://i.ytimg.com/vi/hkHxsf7eyDI/hqdefault.jpg"
-    }
-  ]
+  "live": []
 }
