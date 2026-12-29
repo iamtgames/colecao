@@ -1,7 +1,25 @@
 {
-  "updated": "2026-12-29T22:00:26.131Z",
-  "youtubeCheckedAt": "2026-12-29T19:45:22.299Z",
+  "updated": "2026-12-29T22:15:22.679Z",
+  "youtubeCheckedAt": "2026-12-29T22:15:22.680Z",
   "live": [
+    {
+      "id": 5,
+      "n": "DJ Games Retro",
+      "plat": "youtube",
+      "videoId": "SAij7SiYpTA",
+      "videoTitle": "🚀 Live de Vendas - DJ Games Retro AO VIVO | 29/12/2026",
+      "videoUrl": "https://www.youtube.com/watch?v=SAij7SiYpTA",
+      "thumbnail": "https://i.ytimg.com/vi/SAij7SiYpTA/hqdefault.jpg"
+    },
+    {
+      "id": 9,
+      "n": "Rodrigo Retro Games",
+      "plat": "youtube",
+      "videoId": "tc8zOfk5F0Y",
+      "videoTitle": "LIVE DE VENDAS! (Rodrigo Games) 29/12",
+      "videoUrl": "https://www.youtube.com/watch?v=tc8zOfk5F0Y",
+      "thumbnail": "https://i.ytimg.com/vi/tc8zOfk5F0Y/hqdefault.jpg"
+    },
     {
       "id": 17,
       "n": "joaodobife",
