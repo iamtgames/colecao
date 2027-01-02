@@ -1,15 +1,5 @@
 {
-  "updated": "2027-01-02T14:00:37.177Z",
+  "updated": "2027-01-02T14:15:18.287Z",
   "youtubeCheckedAt": "2027-01-02T13:45:17.221Z",
-  "live": [
-    {
-      "id": 13,
-      "n": "PELEHZADA",
-      "plat": "twitch",
-      "login": "pelehzada",
-      "videoTitle": "Gbound",
-      "videoUrl": "https://www.twitch.tv/pelehzada",
-      "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pelehzada-440x248.jpg"
-    }
-  ]
+  "live": []
 }
